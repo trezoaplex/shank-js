@@ -1,5 +1,5 @@
-import { RustbinConfig } from '@metaplex-foundation/rustbin';
-import type { Idl } from '@metaplex-foundation/kinobi';
+import { RustbinConfig } from '@trezoaplex-foundation/rustbin';
+import type { Idl } from '@trezoaplex-foundation/kinobi';
 
 export { RustbinConfig };
 
@@ -16,7 +16,7 @@ export type BaseGeneratorOptions = {
 };
 
 export type AnchorGeneratorOptions = BaseGeneratorOptions & {
-  generator: 'anchor';
+  generator: 'trezoa';
   programId: string;
 };
 

@@ -1,4 +1,4 @@
-import type { Idl } from '@metaplex-foundation/kinobi';
+import type { Idl } from '@trezoaplex-foundation/kinobi';
 import path from 'path';
 import { AnchorGeneratorOptions, RustbinConfig } from '../types';
 import { checkAndInstallRustBinary, consumeIdl, executeBinary } from '../utils';
@@ -12,9 +12,9 @@ export default async function generate(
   const binaryOptions = { cwd: programDir };
   const rustbinConfig: RustbinConfig = {
     rootDir: binaryInstallDir,
-    binaryName: 'anchor',
-    binaryCrateName: 'anchor-cli',
-    libName: 'anchor-lang',
+    binaryName: 'trezoa',
+    binaryCrateName: 'trezoa-cli',
+    libName: 'trezoa-lang',
     cargoToml: path.join(programDir, 'Cargo.toml'),
     dryRun: false,
     ...config.rustbin,

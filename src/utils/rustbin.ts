@@ -3,7 +3,7 @@ import {
   rustbinMatch,
   RustbinMatchReturn,
   ConfirmInstallArgs,
-} from '@metaplex-foundation/rustbin';
+} from '@trezoaplex-foundation/rustbin';
 import { logInfo } from './logs';
 
 export type RustBinaryResult = Omit<RustbinMatchReturn, 'binVersion'> & {

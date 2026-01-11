@@ -1,4 +1,4 @@
-import type { Idl } from '@metaplex-foundation/kinobi';
+import type { Idl } from '@trezoaplex-foundation/kinobi';
 import { readFileSync, rmSync } from 'fs';
 import path from 'path';
 import { GeneratorOptions } from '../types';

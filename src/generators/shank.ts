@@ -1,4 +1,4 @@
-import type { Idl } from '@metaplex-foundation/kinobi';
+import type { Idl } from '@trezoaplex-foundation/kinobi';
 import path from 'path';
 import { RustbinConfig, ShankGeneratorOptions } from '../types';
 import { checkAndInstallRustBinary, consumeIdl, executeBinary } from '../utils';

@@ -1,6 +1,6 @@
-import type { Idl } from '@metaplex-foundation/kinobi';
+import type { Idl } from '@trezoaplex-foundation/kinobi';
 import { existsSync, rmSync, writeFileSync } from 'fs';
-import generateUsingAnchor from './generators/anchor';
+import generateUsingAnchor from './generators/trezoa';
 import generateUsingShank from './generators/shank';
 import { GeneratorOptions } from './types';
 import { getIdlPath, logInfo, logWarn } from './utils';
@@ -26,7 +26,7 @@ function removeCurrentIdl(config: GeneratorOptions): void {
 }
 
 async function handleGenerator(config: GeneratorOptions): Promise<Idl> {
-  if (config.generator === 'anchor') {
+  if (config.generator === 'trezoa') {
     return generateUsingAnchor(config);
   }
 

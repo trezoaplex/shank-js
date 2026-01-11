@@ -1,7 +1,7 @@
 {
-  "name": "@metaplex-foundation/shank-js",
+  "name": "@trezoaplex-foundation/shank-js",
   "version": "0.1.5",
-  "description": "Generate IDL files via Anchor or Shank",
+  "description": "Generate IDL files via Trezoa or Shank",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
@@ -13,18 +13,18 @@
     "access": "public"
   },
   "keywords": [
-    "solana",
+    "trezoa",
     "idl",
     "shank",
     "generator"
   ],
-  "author": "Metaplex Maintainers <contact@metaplex.com>",
+  "author": "Trezoaplex Maintainers <contact@trezoaplex.com>",
   "license": "MIT",
   "repository": {
-    "url": "https://github.com/metaplex-foundation/shank-js.git"
+    "url": "https://github.com/trezoaplex-foundation/shank-js.git"
   },
   "devDependencies": {
-    "@metaplex-foundation/kinobi": "^0.17.4",
+    "@trezoaplex-foundation/kinobi": "^0.17.4",
     "@types/debug": "^4.1.7",
     "@types/node": "^18.11.17",
     "@types/prettier": "^2.7.1",
@@ -40,7 +40,7 @@
     "typescript": "^5.3.3"
   },
   "dependencies": {
-    "@metaplex-foundation/rustbin": "^0.3.5",
+    "@trezoaplex-foundation/rustbin": "^0.3.5",
     "ansi-colors": "^4.1.3",
     "debug": "^4.3.4"
   },
