@@ -12,7 +12,7 @@ coverage
 
 # IDEs and editors
 .idea
-.project
+.trezoa
 .classpath
 .c9/
 *.launch

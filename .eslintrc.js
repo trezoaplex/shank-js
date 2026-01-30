@@ -9,7 +9,7 @@ module.exports = {
   parserOptions: {
     ecmaVersion: 'latest',
     sourceType: 'module',
-    project: './tsconfig.json',
+    trezoa: './tsconfig.json',
   },
   rules: {
     '@typescript-eslint/no-use-before-define': 'off',
